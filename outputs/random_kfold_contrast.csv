@@ -1,0 +1,4 @@
+model,MAE,MAPE
+Final model,31.324,1.329
+"LightGBM, raw features incl. quote_signal",37.878,1.576
+"LightGBM, raw features, no quote_signal",51.618,2.197

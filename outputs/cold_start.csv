@@ -1,0 +1,4 @@
+,MAE,MAPE
+Cities seen in training (upper bound),36.099,1.483
+"Unseen cities, geographic fallback (final)",41.328,1.679
+"Unseen cities, no fallback (city effect = 0)",52.469,2.177

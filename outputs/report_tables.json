@@ -1,0 +1,190 @@
+{
+  "cv": [
+    {
+      "model": "Naive: median rate/mile by equipment x distance band",
+      "MAE_clean": 79.554,
+      "RMSE_clean": 109.565,
+      "MAPE_clean": 3.587,
+      "MedAPE_clean": 3.073,
+      "MAE_all": 132.042,
+      "MAPE_all": 5.914,
+      "MAPE_clean_fold3": 3.544,
+      "2025-07..2025-08": 3.685,
+      "2025-08..2025-09": 3.533,
+      "2025-09..2025-10": 3.544
+    },
+    {
+      "model": "LightGBM, raw features incl. quote_signal",
+      "MAE_clean": 76.897,
+      "RMSE_clean": 107.178,
+      "MAPE_clean": 3.531,
+      "MedAPE_clean": 2.685,
+      "MAE_all": 129.298,
+      "MAPE_all": 5.776,
+      "MAPE_clean_fold3": 3.458,
+      "2025-07..2025-08": 3.65,
+      "2025-08..2025-09": 3.485,
+      "2025-09..2025-10": 3.458
+    },
+    {
+      "model": "LightGBM, raw features, no quote_signal",
+      "MAE_clean": 92.093,
+      "RMSE_clean": 122.866,
+      "MAPE_clean": 3.862,
+      "MedAPE_clean": 3.625,
+      "MAE_all": 144.388,
+      "MAPE_all": 6.103,
+      "MAPE_clean_fold3": 4.884,
+      "2025-07..2025-08": 2.307,
+      "2025-08..2025-09": 4.395,
+      "2025-09..2025-10": 4.884
+    },
+    {
+      "model": "Final model",
+      "MAE_clean": 37.23,
+      "RMSE_clean": 53.524,
+      "MAPE_clean": 1.589,
+      "MedAPE_clean": 1.353,
+      "MAE_all": 90.213,
+      "MAPE_all": 3.957,
+      "MAPE_clean_fold3": 1.491,
+      "2025-07..2025-08": 1.845,
+      "2025-08..2025-09": 1.431,
+      "2025-09..2025-10": 1.491
+    },
+    {
+      "model": "  - no LightGBM stage 2",
+      "MAE_clean": 37.3,
+      "RMSE_clean": 53.656,
+      "MAPE_clean": 1.59,
+      "MedAPE_clean": 1.36,
+      "MAE_all": 90.28,
+      "MAPE_all": 3.958,
+      "MAPE_clean_fold3": 1.492,
+      "2025-07..2025-08": 1.847,
+      "2025-08..2025-09": 1.433,
+      "2025-09..2025-10": 1.492
+    },
+    {
+      "model": "  - no lane effects",
+      "MAE_clean": 39.454,
+      "RMSE_clean": 56.583,
+      "MAPE_clean": 1.691,
+      "MedAPE_clean": 1.445,
+      "MAE_all": 92.412,
+      "MAPE_all": 4.057,
+      "MAPE_clean_fold3": 1.606,
+      "2025-07..2025-08": 1.918,
+      "2025-08..2025-09": 1.547,
+      "2025-09..2025-10": 1.606
+    },
+    {
+      "model": "  + weekday dummies",
+      "MAE_clean": 38.057,
+      "RMSE_clean": 54.65,
+      "MAPE_clean": 1.631,
+      "MedAPE_clean": 1.401,
+      "MAE_all": 91.035,
+      "MAPE_all": 3.994,
+      "MAPE_clean_fold3": 1.544,
+      "2025-07..2025-08": 1.997,
+      "2025-08..2025-09": 1.35,
+      "2025-09..2025-10": 1.544
+    },
+    {
+      "model": "  - no quarter-end ramp",
+      "MAE_clean": 63.141,
+      "RMSE_clean": 87.318,
+      "MAPE_clean": 2.705,
+      "MedAPE_clean": 2.491,
+      "MAE_all": 115.748,
+      "MAPE_all": 5.072,
+      "MAPE_clean_fold3": 1.963,
+      "2025-07..2025-08": 4.324,
+      "2025-08..2025-09": 1.828,
+      "2025-09..2025-10": 1.963
+    },
+    {
+      "model": "  - no drift term",
+      "MAE_clean": 74.712,
+      "RMSE_clean": 97.694,
+      "MAPE_clean": 3.219,
+      "MedAPE_clean": 3.128,
+      "MAE_all": 127.219,
+      "MAPE_all": 5.479,
+      "MAPE_clean_fold3": 3.844,
+      "2025-07..2025-08": 2.445,
+      "2025-08..2025-09": 3.368,
+      "2025-09..2025-10": 3.844
+    },
+    {
+      "model": "  - no ramp, no drift",
+      "MAE_clean": 81.749,
+      "RMSE_clean": 110.065,
+      "MAPE_clean": 3.511,
+      "MedAPE_clean": 3.222,
+      "MAE_all": 134.154,
+      "MAPE_all": 5.764,
+      "MAPE_clean_fold3": 4.505,
+      "2025-07..2025-08": 2.001,
+      "2025-08..2025-09": 4.028,
+      "2025-09..2025-10": 4.505
+    }
+  ],
+  "fold_cols": [
+    "2025-07..2025-08",
+    "2025-08..2025-09",
+    "2025-09..2025-10"
+  ],
+  "cold": [
+    {
+      "model": "Cities seen in training (upper bound)",
+      "MAE": 36.099,
+      "MAPE": 1.483
+    },
+    {
+      "model": "Unseen cities, geographic fallback (final)",
+      "MAE": 41.328,
+      "MAPE": 1.679
+    },
+    {
+      "model": "Unseen cities, no fallback (city effect = 0)",
+      "MAE": 52.469,
+      "MAPE": 2.177
+    }
+  ],
+  "random": [
+    {
+      "model": "Final model",
+      "MAE": 31.324,
+      "MAPE": 1.329
+    },
+    {
+      "model": "LightGBM, raw features incl. quote_signal",
+      "MAE": 37.878,
+      "MAPE": 1.576
+    },
+    {
+      "model": "LightGBM, raw features, no quote_signal",
+      "MAE": 51.618,
+      "MAPE": 2.197
+    }
+  ],
+  "december": {
+    "Final model": 861.4,
+    "no quarter-end ramp": 850.6,
+    "no drift term": 829.0,
+    "no ramp, no drift": 814.9
+  },
+  "model": {
+    "n_train_rows": 48000,
+    "n_label_outliers_removed": 677,
+    "clean_residual_sigma_log": 0.0188,
+    "lane_shrinkage_k": 2.77,
+    "validation_pred_mean": 2397.7430691666664,
+    "validation_pred_min": 192.6,
+    "validation_pred_max": 7081.18,
+    "december_min": 827.97,
+    "december_max": 894.2
+  }
+}

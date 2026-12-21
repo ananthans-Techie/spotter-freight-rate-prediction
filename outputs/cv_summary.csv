@@ -1,0 +1,11 @@
+model,MAE_clean,RMSE_clean,MAPE_clean,MedAPE_clean,MAE_all,MAPE_all,MAPE_clean_fold3
+Naive: median rate/mile by equipment x distance band,79.554,109.565,3.587,3.073,132.042,5.914,3.544
+"LightGBM, raw features incl. quote_signal",76.897,107.178,3.531,2.685,129.298,5.776,3.458
+"LightGBM, raw features, no quote_signal",92.093,122.866,3.862,3.625,144.388,6.103,4.884
+Final model,37.23,53.524,1.589,1.353,90.213,3.957,1.491
+  - no LightGBM stage 2,37.3,53.656,1.59,1.36,90.28,3.958,1.492
+  - no lane effects,39.454,56.583,1.691,1.445,92.412,4.057,1.606
+  + weekday dummies,38.057,54.65,1.631,1.401,91.035,3.994,1.544
+  - no quarter-end ramp,63.141,87.318,2.705,2.491,115.748,5.072,1.963
+  - no drift term,74.712,97.694,3.219,3.128,127.219,5.479,3.844
+"  - no ramp, no drift",81.749,110.065,3.511,3.222,134.154,5.764,4.505

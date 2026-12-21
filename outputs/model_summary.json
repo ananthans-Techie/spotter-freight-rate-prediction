@@ -1,0 +1,11 @@
+{
+  "n_train_rows": 48000,
+  "n_label_outliers_removed": 677,
+  "clean_residual_sigma_log": 0.0188,
+  "lane_shrinkage_k": 2.77,
+  "validation_pred_mean": 2397.7430691666664,
+  "validation_pred_min": 192.6,
+  "validation_pred_max": 7081.18,
+  "december_min": 827.97,
+  "december_max": 894.2
+}

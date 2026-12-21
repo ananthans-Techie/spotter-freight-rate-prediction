@@ -1,0 +1,7 @@
+# assessment inputs are not redistributed; place them in data/ (see README)
+data/*.csv
+Freight_Rate_ML_Assessment.pdf
+__pycache__/
+*.pyc
+.venv/
+node_modules/
